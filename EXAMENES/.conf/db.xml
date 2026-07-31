@@ -1,0 +1,62 @@
+<N>
+5
+</N>
+<CURRENT>
+1
+</CURRENT>
+<DESC000>
+Banco de Preguntas Oficial
+</DESC000>
+<LOCAL000>
+1
+</LOCAL000>
+<DBNAME000>
+EXAMENES
+</DBNAME000>
+<DESC001>
+Banco de Preguntas Concurso
+</DESC001>
+<LOCAL001>
+1
+</LOCAL001>
+<DBNAME001>
+EXAMEN_TECNICO
+</DBNAME001>
+<DESC002>
+Banco de Preguntas Remoto
+</DESC002>
+<LOCAL002>
+0
+</LOCAL002>
+<DBEXT002>
+host=192.168.0.101 dbname=EXremoto user=test01 password=1234567abc
+</DBEXT002>
+<DESC003>
+Base de Datos de Esteban Arias
+</DESC003>
+<LOCAL003>
+1
+</LOCAL003>
+<DBNAME003>
+ESTEBAN_ARIAS
+</DBNAME003>
+<DESC004>
+Base de Datos de Kevin Moraga
+</DESC004>
+<LOCAL004>
+1
+</LOCAL004>
+<DBNAME004>
+MORAGA
+</DBNAME004>
+
+NUMBER OF DATABASES = 7
+DESCRIPTION = Esta es la descripcion de la base de datos
+LOCAL = 1
+DATABASE = EXAMENES
+DATABASE = EX_VACIA
+host=192.168.0.101 dbname=EXremoto user=test01 password=1234567abc
+
+
+
+

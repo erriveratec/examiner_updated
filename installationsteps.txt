@@ -1,0 +1,70 @@
+1) Descomprimer EX.tar con tar xvfz 
+
+2) Meterse a bin a eliminar los archivos, asi como el archivo EX en EXAMENES
+
+3) Limpiar en la carpeta principal todo menos las carpetas
+
+4) Instalar:
+	texlive-full
+	libpq-dev
+	libgtk2.0-dev
+	libgtk-3-dev
+	postgresql
+	gnuplot
+	evince
+	xterm
+	
+5) Ingresar a postgres
+	sudo su postgres
+	psql
+	\h
+	crear usuario que sea super usuario: CREATE USER #USERNAME# SUPERUSER
+	\q
+	exit hasta salir.
+	
+6) Ejecutar: dentro de posgres createdb EXAMENES
+
+7) Mover a home el archivo examiner-sin-datos.pg
+
+8) Ejecutar: psql EXAMENES < examiner-sin-datos.pg
+
+9) Verificar estado de la tabla: psql EXAMENES
+	\d
+	Muestra las relaciones
+
+10) En home: mkdir MY_EXAMENES
+
+11) En MY_EXAMENES ejecutar: mkdir backup exams figures gnuplot latex reports
+
+12) Ejecutar el programa en EXAMENES: /EX
+
+13) Configurar directorios con los directorios de MY_EXAMENES
+ls
+14) Configurar en codigo latex:
+
+\usepackage{amsmath, amssymb, amsfonts, amsthm}
+\usepackage{adjustbox}
+\usetikzlibrary{arrows, shapes.gates.logic.US, shapes.gates.logic.IEC,circuits.logic.IEC, calc}
+\input{kvmacros}
+\usetikzlibrary{calc}
+\usepackage{tikz, tkz-graph, tkz-berge}
+\usetikzlibrary{shadows}
+
+15) Configurar visualizacion de interfaz
+
+16) Restaurar base de datos, moviendo a la carpeta de backup lo que se va a restaurar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
